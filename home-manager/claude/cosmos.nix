@@ -30,6 +30,7 @@
     ../common/features/yazi
     ../common/features/lf
     ../common/features/zsh
+    ../common/features/wolframEngine.nix
     ../common/features/sirula
     ../common/features/feh.nix
     ../common/features/devtools.nix
