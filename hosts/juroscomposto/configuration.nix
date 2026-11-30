@@ -46,6 +46,7 @@
     ../common/global/zram.nix
     ../common/global/verifyStore.nix
     ../common/global/jellyfin.nix
+    ../common/global/llama-cpp.nix
     ../common/global/gitea.nix
     ../common/global/msmtp.nix
     ../common/global/smartd.nix
