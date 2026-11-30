@@ -19,6 +19,9 @@
       cache-type-k = "q8_0"; # halve KV cache VRAM vs f16
       cache-type-v = "q8_0";
       flash-attn = "on";
+      # Unload the model (free VRAM) after 5 min without requests;
+      # it reloads automatically on the next request.
+      sleep-idle-seconds = 300;
       # --fit (on by default) splits layers/MoE experts between VRAM and RAM
       # automatically, so no manual n-gpu-layers / n-cpu-moe needed.
 
