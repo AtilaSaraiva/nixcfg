@@ -64,6 +64,11 @@
     "vm.dirty_background_ratio" = 1;
   };
 
+  boot.extraModprobeConfig = ''
+    options rtw88_core disable_lps_deep=y
+    options rtw88_pci disable_aspm=y
+  '';
+
   gaming = {
     enable = true;
     hardwareConfiguration = ./hardware-configuration.nix;
