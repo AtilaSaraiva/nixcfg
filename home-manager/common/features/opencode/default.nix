@@ -9,6 +9,21 @@
       autoupdate = true;
       default_agent = "manager";
       lsp = true;
+      provider = {
+        # Local llama-server (hosts/common/global/llama-cpp.nix)
+        llamacpp = {
+          npm = "@ai-sdk/openai-compatible";
+          name = "llama.cpp (local)";
+          options.baseURL = "http://127.0.0.1:8012/v1";
+          models."qwen3.8-27b" = {
+            name = "Qwen3.8 27B (local)";
+            limit = {
+              context = 32768; # keep in sync with ctx-size in llama-cpp.nix
+              output = 8192;
+            };
+          };
+        };
+      };
       permission = {
         bash = {
           "*" = "ask";

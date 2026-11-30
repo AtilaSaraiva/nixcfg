@@ -15,7 +15,9 @@
       alias = "qwen3.8-27b";
       no-mmproj = true; # skip the vision projector to save ~0.9G VRAM
 
-      ctx-size = 16384; # raise if VRAM allows; --fit offloads layers to RAM otherwise
+      ctx-size = 32768; # opencode needs >16k; --fit offloads layers to RAM if it does not fit
+      cache-type-k = "q8_0"; # halve KV cache VRAM vs f16
+      cache-type-v = "q8_0";
       flash-attn = "on";
       # --fit (on by default) splits layers/MoE experts between VRAM and RAM
       # automatically, so no manual n-gpu-layers / n-cpu-moe needed.
