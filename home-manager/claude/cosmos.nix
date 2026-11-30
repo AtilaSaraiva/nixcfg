@@ -49,6 +49,12 @@
     nixcfg = "Files/nixcfg";
   };
 
+  # The default Nix profile on cosmos is owned by `atila`, which trips
+  # oh-my-zsh's compaudit for this user. Must run before oh-my-zsh is sourced.
+  programs.zsh.initContent = lib.mkBefore ''
+    ZSH_DISABLE_COMPFIX=true
+  '';
+
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
   home.stateVersion = "23.11";
 }
