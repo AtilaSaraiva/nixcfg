@@ -3,6 +3,7 @@
 pkgs: rec {
   # example = pkgs.callPackage ./example { };
   amdgpu-fan = pkgs.callPackage ./amdgpu-fan { };
+  curseforge = pkgs.callPackage ./curseforge { };
   i3empty = pkgs.callPackage ./i3empty { };
   madagascar = pkgs.callPackage ./madagascar { };
   nixosbuild = pkgs.callPackage ./nixosbuild { };
