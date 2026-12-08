@@ -88,9 +88,30 @@
   services.flatpak.packages = [
     "com.heroicgameslauncher.hgl"
     "com.usebottles.bottles"
+    "org.freedesktop.Platform.VulkanLayer.gamescope/x86_64/25.08"
     "com.fightcade.Fightcade"
     "io.mrarm.mcpelauncher"
+    "net.lutris.Lutris"
   ];
+
+  # DP-1 is 2560x1440. -w/-h must match -W/-H or the cursor grab rectangle
+  # drifts off the picture. Wine's virtual desktop keeps Battle.net's extra
+  # windows inside that one surface.
+  xdg.desktopEntries.battlenet-gamescope = {
+    name = "Battle.net (Gamescope)";
+    comment = "Battle.net in Gamescope with the cursor grabbed";
+    exec = "${pkgs.writeShellScript "battlenet-gamescope" ''
+      set -eu
+      export WINEPREFIX="$HOME/Games/battlenet"
+      exec /run/current-system/sw/bin/gamescope \
+        -f -W 2560 -H 1440 -w 2560 -h 1440 --force-grab-cursor -- \
+        /run/current-system/sw/bin/wine explorer /desktop=battlenet,2560x1440 \
+        "C:\\Program Files (x86)\\Battle.net\\Battle.net Launcher.exe"
+    ''}";
+    terminal = false;
+    type = "Application";
+    categories = [ "Game" ];
+  };
 
 
   home.packages = [

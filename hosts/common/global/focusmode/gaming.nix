@@ -10,7 +10,7 @@ lib.mkIf (!config.focusMode && config.gaming.enable) {
     luanti
     stable.lutris
     stable.rpcs3
-    wine-wayland
+    wineWow64Packages.stagingFull
     steam-run
     protontricks
     gamemode
