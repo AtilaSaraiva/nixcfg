@@ -75,6 +75,11 @@ Host hijitus
     ForwardX11 yes
     ForwardX11Trusted yes
 
+Host clautus
+    HostName hijitus.physics.ualberta.ca
+    User atila1
+    PreferredAuthentications publickey
+
 Host cedar
     HostName cedar.alliancecan.ca
     User saraivaq
