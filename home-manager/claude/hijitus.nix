@@ -36,6 +36,12 @@
     ../common/features/defaults.nix
   ];
 
+
+  home = {
+    username = "atila1";
+    homeDirectory = "/home/atila1";
+  };
+
   folders = {
     repos = "codes";
     projects = "projects";
