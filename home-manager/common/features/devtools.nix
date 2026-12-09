@@ -51,6 +51,13 @@
           claude: clau:Files/learningFrench
         tags: [ french language ]
 
+      beamer:
+        path: beamerTemplate
+        url: git@github.com:AtilaSaraiva/beamerTemplate.git
+        remotes: 
+          claude: clau:Files/beamerTemplate
+          hub: git@github.com:AtilaSaraiva/beamerTemplate.git
+
       seqcomp:
         path: julia/SequentialZfpCompression.jl
         url: git@github.com:AtilaSaraiva/SequentialZfpCompression.jl.git
