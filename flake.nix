@@ -209,10 +209,26 @@
       };
       "claude@cosmos" = home-manager.lib.homeManagerConfiguration {
         pkgs = nixpkgs.legacyPackages.x86_64-linux; # Home-manager requires 'pkgs' instance
-        extraSpecialArgs = {inherit inputs outputs;} // {machine = "atila@cosmos";};
+        extraSpecialArgs = {inherit inputs outputs;} // {machine = "atila1@cosmos";};
         modules = [
           # > Our main home-manager configuration file <
           ./home-manager/claude/cosmos.nix
+        ];
+      };
+      "claude@hijitus" = home-manager.lib.homeManagerConfiguration {
+        pkgs = nixpkgs.legacyPackages.x86_64-linux; # Home-manager requires 'pkgs' instance
+        extraSpecialArgs = {inherit inputs outputs;} // {machine = "atila1@hijitus";};
+        modules = [
+          # > Our main home-manager configuration file <
+          ./home-manager/claude/hijitus.nix
+        ];
+      };
+      "claude@saigml" = home-manager.lib.homeManagerConfiguration {
+        pkgs = nixpkgs.legacyPackages.x86_64-linux; # Home-manager requires 'pkgs' instance
+        extraSpecialArgs = {inherit inputs outputs;} // {machine = "atila1@saigml";};
+        modules = [
+          # > Our main home-manager configuration file <
+          ./home-manager/claude/saigml.nix
         ];
       };
     };

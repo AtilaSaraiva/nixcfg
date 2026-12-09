@@ -27,6 +27,7 @@
     mktorrent
     gdu
     octave # for calculating stuff
+    ghostscript_headless
 
     replaceSymlinks
     snippetPicker
