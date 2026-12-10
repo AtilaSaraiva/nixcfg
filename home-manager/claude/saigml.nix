@@ -36,17 +36,18 @@
     ../common/features/defaults.nix
   ];
 
+  home = {
+    username = "atila1";
+    homeDirectory = "/home/atila1";
+  };
+
   programs.zsh = {
-    initExtra = ''
+    enable = true;
+    initContent = ''
       if [ -e '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh' ]; then
         . '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh'
       fi
     '';
-  };
-
-  home = {
-    username = "atila1";
-    homeDirectory = "/home/atila1";
   };
 
   folders = {
