@@ -40,6 +40,11 @@ Host clau
     User claude
     PreferredAuthentications publickey
 
+Host clautinha
+    HostName betinha
+    User claude
+    PreferredAuthentications publickey
+
 Host cosmos
     HostName cosmos
     User atila
