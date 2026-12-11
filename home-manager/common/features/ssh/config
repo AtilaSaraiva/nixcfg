@@ -46,12 +46,12 @@ Host clautinha
     PreferredAuthentications publickey
 
 Host cosmos
-    HostName cosmos
+    HostName 142.244.195.13
     User atila
     PreferredAuthentications publickey
 
 Host cos
-    HostName cosmos
+    HostName 142.244.195.13
     User atila
     PreferredAuthentications publickey
     ProxyCommand ssh betinha -W %h:%p
