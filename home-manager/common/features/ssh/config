@@ -57,7 +57,7 @@ Host cos
     ProxyCommand ssh betinha -W %h:%p
 
 Host cos1
-    HostName cosmos
+    HostName cos
     User atila1
     PreferredAuthentications publickey
     ProxyCommand ssh betinha -W %h:%p
@@ -155,12 +155,12 @@ Host narval
     User saraivaq
 
 Host saigml
-    HostName saig-ml.physics.ualberta.ca
+    HostName 142.244.185.208
     user atila
     PreferredAuthentications publickey
 
 Host clauml
-    HostName saig-ml.physics.ualberta.ca
+    HostName 142.244.185.208
     user atila1
     PreferredAuthentications publickey
 
