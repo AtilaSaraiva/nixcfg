@@ -57,7 +57,7 @@ Host cos
     ProxyCommand ssh betinha -W %h:%p
 
 Host cos1
-    HostName cos
+    HostName 142.244.195.13
     User atila1
     PreferredAuthentications publickey
     ProxyCommand ssh betinha -W %h:%p
