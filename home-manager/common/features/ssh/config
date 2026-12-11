@@ -63,7 +63,7 @@ Host cos1
     ProxyCommand ssh betinha -W %h:%p
 
 Host sml
-    HostName saigml
+    HostName 142.244.185.208
     PreferredAuthentications publickey
     ProxyCommand ssh betinha -W %h:%p
 
