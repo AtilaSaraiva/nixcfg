@@ -92,7 +92,7 @@
     "com.fightcade.Fightcade"
     "io.mrarm.mcpelauncher"
     "net.lutris.Lutris"
-    "com.epicgames.launcher/x86_64/master"
+    "com.epicgames.launcher"
   ];
 
   # DP-1 is 2560x1440. -w/-h must match -W/-H or the cursor grab rectangle
