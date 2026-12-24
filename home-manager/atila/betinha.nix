@@ -76,6 +76,7 @@
   home.packages = [
     (lib.hiPrio pkgs.stable.mathematica)
     pkgs.luanti
+    pkgs.irori
   ];
 
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
