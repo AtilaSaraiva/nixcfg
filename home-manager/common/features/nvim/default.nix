@@ -3,7 +3,12 @@
 {
   home.sessionVariables.EDITOR = "nvim";
 
-  programs.neovim.enable = true;
+  programs.neovim = {
+    enable = true;
+    # Keep the legacy providers (default flipped to false in HM 26.05).
+    withPython3 = true;
+    withRuby = true;
+  };
 
   home.packages = with pkgs; [
     nixd
