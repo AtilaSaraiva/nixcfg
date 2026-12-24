@@ -6,7 +6,6 @@ lib.mkIf (!config.focusMode && config.gaming.enable) {
     vulkan-tools
     winetricks
     mangohud
-    zeroad
     luanti
     stable.lutris
     stable.rpcs3
