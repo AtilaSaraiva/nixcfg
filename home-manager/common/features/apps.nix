@@ -14,7 +14,7 @@
     obs-studio-wrapped
     inkscape-with-extensions
     blanket
-    libreoffice-fresh
+    libreoffice
     yt-dlp
     gimp
     kopia
