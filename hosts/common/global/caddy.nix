@@ -8,7 +8,7 @@
     '';
   };
 
-  services.caddy.environmentFile = /secrets/tailscale.env;
+  services.caddy.environmentFile = "/secrets/tailscale.env";
 
 
   services.tailscale.permitCertUid = "caddy";
