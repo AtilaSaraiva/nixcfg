@@ -77,6 +77,11 @@
   # to prevent random freezes
   boot.kernelParams = [ "idle=nomwait" ];
 
+  # Root lives inside LUKS ("crypted"), so its device only appears after the
+  # passphrase is typed. Wait forever instead of the default 90s, which drops
+  # the initrd into emergency mode if the passphrase is entered late.
+  fileSystems."/".options = [ "x-systemd.device-timeout=0" ];
+
   # https://nixos.wiki/wiki/FAQ/When_do_I_update_stateVersion
   system.stateVersion = "21.11";
 }
