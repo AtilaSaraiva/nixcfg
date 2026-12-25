@@ -6,7 +6,16 @@
   # This one contains whatever you want to overlay
   # You can change versions, add patches, set compilation flags, anything really.
   # https://nixos.wiki/wiki/Overlays
-  modifications = final: prev: {
+  modifications = final: prev: let
+    smallPkg = name: "${inputs.nixpkgs-small}/pkgs/by-name/${builtins.substring 0 2 name}/${name}/package.nix";
+  in {
+    # irori package definitions from nixos-unstable-small (1.6.8), built against
+    # our own nixpkgs so its deps (unar/gnustep, ...) stay on nixos-unstable.
+    # Drop once nixos-unstable has irori >= 1.6.8.
+    # doCheck off: one test (wine prefix-mode switching) fails in the build sandbox.
+    irori-unwrapped = (final.callPackage (smallPkg "irori-unwrapped") {}).overrideAttrs {doCheck = false;};
+    irori = final.callPackage (smallPkg "irori") {};
+
     # example = prev.example.overrideAttrs (oldAttrs: rec {
     # ...
     # });
