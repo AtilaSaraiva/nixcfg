@@ -8,6 +8,9 @@
     # at the same time. Here's an working example:
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-25.11";
     # Also see the 'unstable-packages' overlay at 'overlays/default.nix'.
+    # Faster-moving channel, used to pull individual packages ahead of
+    # nixos-unstable (see the 'modifications' overlay).
+    nixpkgs-small.url = "github:nixos/nixpkgs/nixos-unstable-small";
 
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
