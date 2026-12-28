@@ -114,6 +114,10 @@
     categories = [ "Game" ];
   };
 
+  xdg.mimeApps.defaultApplications = {
+    "x-scheme-handler/nxm" = "umo.desktop";
+    "x-scheme-handler/momw" = "umo.desktop";
+  };
 
   home.packages = [
     (lib.hiPrio pkgs.stable.mathematica)
