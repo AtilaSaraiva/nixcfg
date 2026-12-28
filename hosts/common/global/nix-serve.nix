@@ -1,6 +1,6 @@
 {
-  services.nix-serve = {
+  services.harmonia.cache = {
     enable = true;
-    secretKeyFile = "/home/atila/.ssh/cache-priv-key.pem";
+    signKeyPaths = [ "/home/atila/.ssh/cache-priv-key.pem" ];
   };
 }
