@@ -16,6 +16,11 @@
     irori-unwrapped = (final.callPackage (smallPkg "irori-unwrapped") {}).overrideAttrs {doCheck = false;};
     irori = final.callPackage (smallPkg "irori") {};
 
+    # buku 5.1.1 still declares 5.1 in its python metadata, which fails the
+    # nixpkgs version check. Same workaround as nixos-unstable-small.
+    # Drop once it reaches nixos-unstable.
+    buku = prev.buku.overrideAttrs {dontCheckPythonMetadata = true;};
+
     # example = prev.example.overrideAttrs (oldAttrs: rec {
     # ...
     # });
