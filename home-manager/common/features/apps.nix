@@ -25,7 +25,7 @@
     wlvncc
     chromium
     calibre
-    rquickshare
+    stable.rquickshare # unstable one fails to compile with the current rustc (bluer crate)
   ];
 
   programs.spotify-player.enable = true;
