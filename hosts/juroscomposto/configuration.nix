@@ -39,6 +39,7 @@
     ../common/global/scanner.nix
     ../common/global/network.nix
     ../common/global/sound.nix
+    ../common/global/mic-dehum.nix
     ../common/global/sway.nix
     ../common/global/virtualization
     ../common/global/locate.nix
